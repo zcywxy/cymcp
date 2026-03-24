@@ -1,0 +1,15 @@
+server:
+    port: 46789
+
+spring:
+  ai:
+    mcp:
+      server:
+        name: cy-mcp
+        version: 1.0.0
+        protocol: streamable
+        streamable-http:
+          mcp-endpoint: /mcp
+        enabled: true
+  main:
+    web-application-type: servlet
